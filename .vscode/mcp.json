@@ -1,0 +1,32 @@
+{
+  // Local-harness workspace MCP format (.vscode/mcp.json uses "servers").
+  // The Copilot harness prefers workspace-root .mcp.json with a top-level "mcpServers" object; see README.
+  "servers": {
+    // Atlassian Rovo MCP (remote, OAuth sign-in). Covers Jira; Atlassian MCP v2 can also reach Bitbucket if your org allows it.
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+
+    // Optional: a separate Bitbucket MCP server, only if your company approves one.
+    // Uncomment, fill in the approved command or URL, and add the matching input below.
+    // Never paste a token here.
+    // ,
+    // "bitbucket": {
+    //   "type": "stdio",
+    //   "command": "<approved-bitbucket-mcp-command>",
+    //   "args": [],
+    //   "env": {
+    //     "BITBUCKET_TOKEN": "${input:bitbucket-token}"
+    //   }
+    // }
+  },
+  "inputs": [
+    // {
+    //   "type": "promptString",
+    //   "id": "bitbucket-token",
+    //   "description": "Bitbucket access token for the approved Bitbucket MCP server",
+    //   "password": true
+    // }
+  ]
+}

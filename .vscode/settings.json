@@ -1,0 +1,13 @@
+{
+  // Required for 3 levels: lets Research Lead and Engineering Lead call their own subagents.
+  // Added in VS Code 1.113. A nested allow-list bug (#335257) broke depth-3 calls around 1.136 and was fixed later; use a current release.
+  "chat.subagents.allowInvocationsFromSubagents": true,
+
+  // Default locations, listed so they are explicit. Both settings are still supported.
+  "chat.agentFilesLocations": {
+    ".github/agents": true
+  },
+  "chat.promptFilesLocations": {
+    ".github/prompts": true
+  }
+}
